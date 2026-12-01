@@ -6,11 +6,13 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 
 export TERM=xterm
 
+
 ## Port Scan ##
 
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
 
 rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
+
 
 
 ## Directory Brute-forcing ##
@@ -53,6 +55,8 @@ dir /AD /S /B
 dir /S /P "folder_name"
 
 
+
+
 ## Subdomain Enumeration ##
 
 subfinder -d example.com -o subdomains.txt
@@ -68,7 +72,9 @@ curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
 gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 
 
+
 ## Vulnerability Scanning ##
+
 
 ## 1. Nuclei ##
 
@@ -80,6 +86,8 @@ nuclei -u https://example.com -s critical,high
 
 nuclei -update-templates
 
+
+
 ## 2. Nmap ##
 
 nmap -sV --script vuln 192.168.1.1
@@ -87,21 +95,26 @@ nmap -sV --script vuln 192.168.1.1
 nmap -p 445 --script smb-vuln* 192.168.1.1
 
 
+
 ## 3. Nikto ##
 
 nikto -h http://example.com
+
 
 ## 4. WPScan (WordPress) ##
 
 wpscan --url https://example.com --enumerate p,t,u
 
+
 ## 5. SQLMap (SQL Injection) ##
 
 sqlmap -u "http://example.com" --batch --dbs
 
+
 ## 6. Dalfox (XSS - Cross-Site Scripting) ##
 
 dalfox url "http://example.com"
+
 
 
 ## 7. পূর্ণাঙ্গ সিস্টেম ও নেটওয়ার্ক স্ক্যানার (GUI / Enterprise Tools) ##
