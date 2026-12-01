@@ -38,6 +38,20 @@ dir /AD /S /B
 dir /S /P "folder_name"
 
 
+## Subdomain Enumeration ##
+
+subfinder -d example.com -o subdomains.txt
+
+assetfinder --subs-only example.com > subdomains.txt
+
+amass enum -passive -d example.com -o subdomains.txt
+
+findomain -t example.com -u subdomains.txt
+
+curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
+
+gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
+
 
 
 
