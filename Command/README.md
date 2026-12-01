@@ -65,13 +65,55 @@ nuclei -u https://example.com -s critical,high
 
 nuclei -update-templates
 
-## 1. Nmap ##
+## 2. Nmap ##
 
 nmap -sV --script vuln 192.168.1.1
 
 nmap -p 445 --script smb-vuln* 192.168.1.1
 
+
+## 3. Nikto ##
+
 nikto -h http://example.com
+
+## 4. WPScan (WordPress) ##
+
+wpscan --url https://example.com --enumerate p,t,u
+
+## 5. SQLMap (SQL Injection)##
+
+sqlmap -u "http://example.com" --batch --dbs
+
+## 6. Dalfox (XSS - Cross-Site Scripting) ##
+
+dalfox url "http://example.com"
+
+
+## 7. পূর্ণাঙ্গ সিস্টেম ও নেটওয়ার্ক স্ক্যানার (GUI / Enterprise Tools) ##
+
+অটোমেটেড ড্যাশবোর্ড ও বিস্তারিত রিপোর্টের জন্য নিচের টুলগুলো সবচেয়ে বেশি ব্যবহৃত হয়:
+• OpenVAS (Greenbone): ওপেন-সোর্স এবং সম্পূর্ণ ফ্রি নেটওয়ার্ক ভালনারেবিলিটি স্ক্যানার।
+• Nessus: ইন্ডাস্ট্রি স্ট্যান্ডার্ড কমার্শিয়াল স্ক্যানার (হোম ল্যাবের জন্য Nessus Essentials ফ্রি)।
+• OWASP ZAP: ওয়েব অ্যাপ্লিকেশন স্ক্যানিংয়ের জন্য ফ্রি ও ওপেন-সোর্স টুল।
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
