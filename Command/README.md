@@ -11,3 +11,26 @@ export TERM=xterm
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
 
 rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
+
+
+## Directory Brute-forcing ##
+
+gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
+
+gobuster dir -u http://example.com -w /usr/share/wordlists/dirb/common.txt -x php,txt,html
+
+dirsearch -u http://example.com -e php,html,js
+
+ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
+
+feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
+
+dirb http://example.com /usr/share/wordlists/dirb/common.txt
+
+find / -type d -name "folder_name" 2>/dev/null
+
+
+
+
+
+
