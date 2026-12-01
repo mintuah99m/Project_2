@@ -38,11 +38,15 @@ feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
 
+## 6. Linux ##
+
 find / -type d -name "folder_name" 2>/dev/null
 
 ls -d */
 
 locate "folder_name"
+
+## 7. Windows CMD ##
 
 dir /AD /S /B
 
