@@ -55,7 +55,7 @@ gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdo
 
 ## Vulnerability Scanning ##
 
-## 1 Nuclei ##
+## 1. Nuclei ##
 
 nuclei -u https://example.com
 
@@ -65,7 +65,7 @@ nuclei -u https://example.com -s critical,high
 
 nuclei -update-templates
 
-## 1Nmap ##
+## 1. Nmap ##
 
 nmap -sV --script vuln 192.168.1.1
 
