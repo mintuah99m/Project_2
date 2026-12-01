@@ -15,15 +15,26 @@ rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 
 ## Directory Brute-forcing ##
 
+## 1. Gobuster ##
+
 gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
 
 gobuster dir -u http://example.com -w /usr/share/wordlists/dirb/common.txt -x php,txt,html
 
+
+## 2. Dirsearch ##
+
 dirsearch -u http://example.com -e php,html,js
+
+## 3. Fuff (Fuzz Faster U Fool) ##
 
 ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
 
+## 4. Feroxbuster##
+
 feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
+
+## 5. Dirb ##
 
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
 
