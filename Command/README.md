@@ -53,6 +53,24 @@ curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
 gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 
 
+## Vulnerability Scanning ##
+
+## Nuclei ##
+
+nuclei -u https://example.com
+
+nuclei -l live_subdomains.txt -o nuclei_results.txt
+
+nuclei -u https://example.com -s critical,high
+
+nuclei -update-templates
+
+nmap -sV --script vuln 192.168.1.1
+
+nmap -p 445 --script smb-vuln* 192.168.1.1
+
+nikto -h http://example.com
+
 
 
 
