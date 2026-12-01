@@ -29,6 +29,14 @@ dirb http://example.com /usr/share/wordlists/dirb/common.txt
 
 find / -type d -name "folder_name" 2>/dev/null
 
+ls -d */
+
+locate "folder_name"
+
+dir /AD /S /B
+
+dir /S /P "folder_name"
+
 
 
 
