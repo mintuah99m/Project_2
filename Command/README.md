@@ -30,7 +30,7 @@ dirsearch -u http://example.com -e php,html,js
 
 ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
 
-## 4. Feroxbuster##
+## 4. Feroxbuster ##
 
 feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 
