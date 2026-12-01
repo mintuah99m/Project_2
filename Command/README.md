@@ -80,7 +80,7 @@ nikto -h http://example.com
 
 wpscan --url https://example.com --enumerate p,t,u
 
-## 5. SQLMap (SQL Injection)##
+## 5. SQLMap (SQL Injection) ##
 
 sqlmap -u "http://example.com" --batch --dbs
 
