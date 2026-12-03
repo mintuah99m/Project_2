@@ -11,10 +11,12 @@ export TERM=xterm
 ```
 ## Port Scan ##
 
+```bash
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
-
+```
+```bash
 rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
-
+```
 
 
 ## Directory Brute-forcing ##
