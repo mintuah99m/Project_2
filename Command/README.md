@@ -196,6 +196,35 @@ hashcat -I
 hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 ```
 
+## 2. John The Ripper ##
+
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
+```
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt --rules hash.txt
+```
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt --rules=Jumbo hash.txt
+```
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt --rules=All hash.txt
+```
+```bash
+john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
+```
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt --mask='?w?d?d' hash.txt
+```
+```bash
+cat list1.txt list2.txt | john --pipe hash.txt
+```
+```bash
+john --wordlist=/usr/share/wordlists/rockyou.txt --min-length=8 --max-length=12 hash.txt
+```
+
+
+
 
 
 
