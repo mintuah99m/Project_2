@@ -218,9 +218,13 @@ hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 
 ## 2. John The Ripper ##
 
+## 1. ওয়ার্ডলিস্টের সাথে রুলস ব্যবহার করা (Wordlist + Rules) ##
+
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
 ```
+## 2. আরও শক্তিশালী রুলস সেট (Jumbo বা All) ##
+
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt --rules hash.txt
 ```
@@ -230,15 +234,34 @@ john --wordlist=/usr/share/wordlists/rockyou.txt --rules=Jumbo hash.txt
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt --rules=All hash.txt
 ```
+## 3. নির্দিষ্ট হ্যাশ ফরম্যাট উল্লেখ করে দেওয়া (--format) ##
+অনেক সময় hash.txt ফাইলে কী ধরনের হ্যাশ আছে তা John একা বুঝতে পারে না। তখন ওয়ার্ডলিস্টের সাথে ফরম্যাট উল্লেখ করে দিতে হয়: 
+(এখানে raw-md5-এর জায়গায় nt, bcrypt, raw-sha256, বা zip ইত্যাদি বসানো যায়।)
+
 ```bash
 john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt
 ```
+
+
+ ## 4. হাইব্রিড অ্যাটাক (Wordlist + Mask) ##
+
+ওয়ার্ডলিস্টের প্রতিটি শব্দের শুরুতে বা শেষে নির্দিষ্ট প্যাটার্ন (যেমন: ২টি সংখ্যা বা ১টি স্পেশাল ক্যারেক্টার) যোগ করে ক্র্যাক করতে
+(এখানে ?w মানে ওয়ার্ডলিস্টের শব্দ এবং ?d?d মানে শেষে ২টি সংখ্যা, যেমন: admin12)।
+
+
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt --mask='?w?d?d' hash.txt
 ```
+## 5. একাধিক ওয়ার্ডলিস্ট একসাথে ব্যবহার করা (Pipe / Stdout) ##
+
 ```bash
 cat list1.txt list2.txt | john --pipe hash.txt
 ```
+
+ ## 6. ওয়ার্ডলিস্ট থেকে নির্দিষ্ট দৈর্ঘ্যের পাসওয়ার্ড ফিল্টার করে চালানো ##
+
+ধরুন আপনি জানেন পাসওয়ার্ডটি কমপক্ষে ৮ অক্ষরের এবং সর্বোচ্চ ১২ অক্ষরের, তাহলে ছোট বা বড় শব্দগুলো বাদ দিয়ে দ্রুত ক্র্যাক করতে:
+
 ```bash
 john --wordlist=/usr/share/wordlists/rockyou.txt --min-length=8 --max-length=12 hash.txt
 ```
