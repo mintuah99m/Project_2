@@ -161,8 +161,40 @@ dalfox url "http://example.com"
 • OWASP ZAP: ওয়েব অ্যাপ্লিকেশন স্ক্যানিংয়ের জন্য ফ্রি ও ওপেন-সোর্স টুল।
 
 
+## Passwords Crack ##
 
+## 1. Hashcat ##
 
+```bash
+hashcat -m <hash_type> -a <attack_mode> <hash_file> <wordlist_or_mask>
+```
+```bash
+hashcat -m 0 -a 0 hashes.txt rockyou.txt -r /usr/share/hashcat/rules/best64.rule
+```
+```bash
+hashcat -m 0 -a 0 hashes.txt rockyou.txt -o cracked.txt
+```
+```bash
+hashcat -m 0 hashes.txt --show
+```
+```bash
+hashcat -m 0 hashes.txt --left
+```
+```bash
+hashcat -m 1000 hashes.txt rockyou.txt --username
+```
+```bash
+hashcat -m 0 hashes.txt rockyou.txt --session my_work
+```
+```bash
+hashcat --restore --session my_work
+```
+```bash
+hashcat -I
+```
+```bash
+hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
+```
 
 
 
