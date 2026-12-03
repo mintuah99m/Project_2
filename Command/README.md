@@ -271,6 +271,8 @@ john --wordlist=/usr/share/wordlists/rockyou.txt --min-length=8 --max-length=12 
 
 ## Msfvenom Payloads Making ##
 
+## 1. Linux ##
+
 ```bash
 msfvenom -l payloads
 ```
