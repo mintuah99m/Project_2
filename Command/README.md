@@ -52,84 +52,101 @@ feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 ```bash
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
 ```
+
 ## 6. Linux ##
 
+```bash
 find / -type d -name "folder_name" 2>/dev/null
-
+```
+```bash
 ls -d */
-
+```
+```bash
 locate "folder_name"
+```
 
 ## 7. Windows CMD ##
 
+```bash
 dir /AD /S /B
-
+```
+```bash
 dir /S /P "folder_name"
-
-
-
+```
 
 
 ## Subdomain Enumeration ##
 
-
+```bash
 subfinder -d example.com -o subdomains.txt
-
+```
+```bash
 assetfinder --subs-only example.com > subdomains.txt
-
+```
+```bash
 amass enum -passive -d example.com -o subdomains.txt
-
+```
+```bash
 findomain -t example.com -u subdomains.txt
-
+```
+```bash
 curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
-
+```
+```bash
 gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
-
-
+```
 
 
 ## Vulnerability Scanning ##
 
-
 ## 1. Nuclei ##
 
+```bash
 nuclei -u https://example.com
-
+```
+```bash
 nuclei -l live_subdomains.txt -o nuclei_results.txt
-
+```
+```bash
 nuclei -u https://example.com -s critical,high
-
+```
+```bash
 nuclei -update-templates
-
-
+```
 
 ## 2. Nmap ##
 
+```bash
 nmap -sV --script vuln 192.168.1.1
-
+```
+```bash
 nmap -p 445 --script smb-vuln* 192.168.1.1
-
+```
 
 
 ## 3. Nikto ##
 
+```bash
 nikto -h http://example.com
-
+```
 
 ## 4. WPScan (WordPress) ##
 
+```bash
 wpscan --url https://example.com --enumerate p,t,u
-
+```
 
 ## 5. SQLMap (SQL Injection) ##
 
+```bash
 sqlmap -u "http://example.com" --batch --dbs
-
+```
 
 ## 6. Dalfox (XSS - Cross-Site Scripting) ##
 
+```bash
 dalfox url "http://example.com"
-
+```
 
 
 ## 7. পূর্ণাঙ্গ সিস্টেম ও নেটওয়ার্ক স্ক্যানার (GUI / Enterprise Tools) ##
