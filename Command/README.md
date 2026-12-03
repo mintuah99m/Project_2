@@ -23,27 +23,35 @@ rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 
 ## 1. Gobuster ##
 
+```bash
 gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
-
+```
+```bash
 gobuster dir -u http://example.com -w /usr/share/wordlists/dirb/common.txt -x php,txt,html
-
+```
 
 ## 2. Dirsearch ##
 
+```bash
 dirsearch -u http://example.com -e php,html,js
-
+```
 ## 3. Fuff (Fuzz Faster U Fool) ##
 
+```bash
 ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
+```
 
 ## 4. Feroxbuster ##
 
+```bash
 feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
+```
 
 ## 5. Dirb ##
 
+```bash
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
-
+```
 ## 6. Linux ##
 
 find / -type d -name "folder_name" 2>/dev/null
