@@ -165,7 +165,7 @@ dalfox url "http://example.com"
 
 ## 1. Hashcat ##
 
-## ১. মৌলিক সিনট্যাক্স (Basic Syntax) ##
+## 1. মৌলিক সিনট্যাক্স (Basic Syntax) ##
 
 ```bash
 hashcat -m <hash_type> -a <attack_mode> <hash_file> <wordlist_or_mask>
@@ -177,31 +177,44 @@ hashcat -m <hash_type> -a <attack_mode> <hash_file> <wordlist_or_mask>
 hashcat -m 0 -a 0 hashes.txt rockyou.txt -r /usr/share/hashcat/rules/best64.rule
 ```
 
+## 3. ফলাফল সেভ করা (-o): ক্র্যাক হওয়া পাসওয়ার্ড নির্দিষ্ট ফাইলে সংরক্ষণ করা। ##
 
 ```bash
 hashcat -m 0 -a 0 hashes.txt rockyou.txt -o cracked.txt
 ```
+
+## 4. ক্র্যাক হওয়া পাসওয়ার্ড দেখা (--show): আগে ক্র্যাক হওয়া পাসওয়ার্ডগুলো potfile থেকে দেখা। ##
+
 ```bash
 hashcat -m 0 hashes.txt --show
 ```
+## 5. বাকি থাকা হ্যাশ দেখা (--left): যেগুলো এখনো ক্র্যাক হয়নি তা দেখা। ##
+
 ```bash
 hashcat -m 0 hashes.txt --left
 ```
+## 6. ইউজারনেমসহ ফাইল হ্যান্ডেল করা (--username): ফাইলে username:hash ফরম্যাট থাকলে। ##
+
 ```bash
 hashcat -m 1000 hashes.txt rockyou.txt --username
 ```
+## 7. সেশন সেভ ও রিজিউম (--session / --restore) ##
+
 ```bash
 hashcat -m 0 hashes.txt rockyou.txt --session my_work
-```
-```bash
 hashcat --restore --session my_work
 ```
+## 8. হার্ডওয়্যার তথ্য দেখা (-I): উপলব্ধ CPU এবং GPU ডিভাইসগুলোর তালিকা দেখা। ##
+
 ```bash
 hashcat -I
 ```
+## 9. স্পিড ওয়ার্কলোড (-w): 1 (কম লোড) থেকে 4 (সর্বোচ্চ লোড/স্পিড) পর্যন্ত সেট করা। ##
+
 ```bash
 hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 ```
+
 
 ## 2. John The Ripper ##
 
