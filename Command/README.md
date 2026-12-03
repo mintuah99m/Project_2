@@ -165,12 +165,19 @@ dalfox url "http://example.com"
 
 ## 1. Hashcat ##
 
+## ১. মৌলিক সিনট্যাক্স (Basic Syntax) ##
+
 ```bash
 hashcat -m <hash_type> -a <attack_mode> <hash_file> <wordlist_or_mask>
 ```
+
+## 2. রুলস ব্যবহার (-r): ওয়ার্ডলিস্টের শব্দগুলোকে পরিবর্তন (যেমন: বড় হাতের অক্ষর বা সংখ্যা যোগ) করে ক্র্যাক করা। ##
+
 ```bash
 hashcat -m 0 -a 0 hashes.txt rockyou.txt -r /usr/share/hashcat/rules/best64.rule
 ```
+
+
 ```bash
 hashcat -m 0 -a 0 hashes.txt rockyou.txt -o cracked.txt
 ```
