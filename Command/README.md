@@ -218,6 +218,12 @@ hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 
 ## 2. John The Ripper ##
 
+(passphrase-protected) SSH প্রাইভেট কী (id_rsa)-কে এমন একটি ফরম্যাটে (হ্যাশ) রূপান্তর করতে ব্যবহৃত হয়
+
+```bash
+/usr/share/john/ssh2john.py id_rsa > hash.txt
+```
+
 ## 1. ওয়ার্ডলিস্টের সাথে রুলস ব্যবহার করা (Wordlist + Rules) ##
 
 ```bash
