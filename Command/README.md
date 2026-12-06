@@ -223,6 +223,9 @@ hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 ```bash
 /usr/share/john/ssh2john.py id_rsa > hash.txt
 ```
+```bash
+ssh2john id_rsa > hash.txt
+```
 
 ## 1. ওয়ার্ডলিস্টের সাথে রুলস ব্যবহার করা (Wordlist + Rules) ##
 
