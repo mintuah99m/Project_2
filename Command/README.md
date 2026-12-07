@@ -412,15 +412,22 @@ impacket-secretsdump -sam Windows/System32/config/SAM \
 -system Windows/System32/config/SYSTEM \
 LOCAL
 ```
-Single line
+Single Line
 
 ```bash
 impacket-secretsdump -sam Windows/System32/config/SAM -security Windows/System32/config/SECURITY -system Windows/System32/config/SYSTEM LOCAL
 ```
+```bash
+impacket-dpapi masterkey \
+-file "Users/vera/AppData/Roaming/Microsoft/Protect/S-1-5-21-2529683458-431225740-1723070931-1000/c90719ef-5b98-474e-b934-136d606a702a" \
+-sid "S-1-5-21-2529683458-431225740-1723070931-1000" \
+-password "minivera"
+```
+Single Line
 
-
-
-
+```bash
+impacket-dpapi masterkey -file "Users/vera/AppData/Roaming/Microsoft/Protect/S-1-5-21-2529683458-431225740-1723070931-1000/c90719ef-5b98-474e-b934-136d606a702a" -sid "S-1-5-21-2529683458-431225740-1723070931-1000" -password "minivera"
+```
 
 
 
