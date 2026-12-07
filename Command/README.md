@@ -418,7 +418,7 @@ Single Line
 impacket-secretsdump -sam Windows/System32/config/SAM -security Windows/System32/config/SECURITY -system Windows/System32/config/SYSTEM LOCAL
 ```
 
-impacket-dpapi Masaterkey
+impacket-dpapi Masterkey
 
 ```bash
 impacket-dpapi masterkey \
