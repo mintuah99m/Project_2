@@ -62,6 +62,9 @@ dirb http://example.com /usr/share/wordlists/dirb/common.txt
 find / -type d -name "folder_name" 2>/dev/null
 ```
 ```bash
+find . -type f -iname "Login Data" 2>/dev/null
+```
+```bash
 ls -d */
 ```
 ```bash
