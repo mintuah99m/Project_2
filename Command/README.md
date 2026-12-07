@@ -412,7 +412,11 @@ impacket-secretsdump -sam Windows/System32/config/SAM \
 -system Windows/System32/config/SYSTEM \
 LOCAL
 ```
+Singale line
 
+```bash
+impacket-secretsdump -sam Windows/System32/config/SAM -security Windows/System32/config/SECURITY -system Windows/System32/config/SYSTEM LOCAL
+```
 
 
 
