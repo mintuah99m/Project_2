@@ -404,7 +404,14 @@ exploit
 run
 ```
 
+## impacket-secretsdump ##
 
+```bash
+impacket-secretsdump -sam Windows/System32/config/SAM \
+-security Windows/System32/config/SECURITY \
+-system Windows/System32/config/SYSTEM \
+LOCAL
+```
 
 
 
