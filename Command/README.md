@@ -27,6 +27,9 @@ rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
 ```
 ```bash
+gobuster dir -u http://10.49.145.133 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -e php,txt,html
+```
+```bash
 gobuster dir -u http://example.com -w /usr/share/wordlists/dirb/common.txt -x php,txt,html
 ```
 
