@@ -451,7 +451,7 @@ seq -w 0000 9999 > passwords.txt
 Use Nano Editor
 ```bash
 #!/bin/bash
-for i in $(seq -w 0000 4872); do
+for i in $(seq -w 0000 9999); do
     echo "$i" >> passwords.txt
 done
 ```
