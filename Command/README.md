@@ -368,6 +368,10 @@ HTTP POST Form (ওয়েব লগইন পেজ)
 ```bash
 hydra -l admin -P passwords.txt example.com http-post-form "/login.php:user=^USER^&pass=^PASS^:Invalid credentials"
 ```
+```bash
+hydra -l admin -P /usr/share/wordlists/rockyou.txt 127.0.0.1 -s 8080 http-post-form "/j_acegi_security_check:j_username=^USER^&j_password=^PASS^:Invalid username or password"
+```
+
 ## 2. Metasploit Framwork ##
 
 ```bash
