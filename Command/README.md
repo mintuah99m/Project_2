@@ -137,9 +137,19 @@ nikto -h http://example.com
 ```
 
 ## 4. WPScan (WordPress) ##
-
+User Enumeration
+```bash
+wpscan --url http://10.49.171.185/blog -e u
+```
+Password Brute-Force
+```bash
+wpscan --url http://10.49.171.185/blog -U admin -P /usr/share/wordlists/rockyou.txt
+```
 ```bash
 wpscan --url https://example.com --enumerate p,t,u
+```
+```bash
+P=Plugins  T=Themes U=Users
 ```
 
 ## 5. SQLMap (SQL Injection) ##
