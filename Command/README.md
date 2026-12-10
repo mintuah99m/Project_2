@@ -442,10 +442,23 @@ python3 /usr/share/doc/python3-impacket/examples/dpapi.py masterkey \
 ```
 
 
+## Passwords Wordlist Making ##
 
-
-
-
+use Terminal
+```bash
+seq -w 0000 9999 > passwords.txt
+```
+Use Nano Editor
+```bash
+#!/bin/bash
+for i in $(seq -w 0000 4872); do
+    echo "$i" >> passwords.txt
+done
+```
+Showing Result
+```bash
+head -n 5 passwords.txt && tail -n 5 passwords.txt
+```
 
 
 
