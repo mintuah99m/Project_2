@@ -35,6 +35,10 @@ gobuster dir -u http://example.com -w /usr/share/wordlists/dirb/common.txt -x ph
 ```bash
 gobuster dir -u http://10.49.145.133 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -e php,txt,html
 ```
+```bash
+gobuster dir -u https://10.49.135.149:8443 -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x .txt,js,html,conf,zip,bak,py -k
+```
+
 
 ## 2. Dirsearch ##
 
