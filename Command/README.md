@@ -58,6 +58,9 @@ feroxbuster -u https://10.49.135.149:8443/ -w /usr/share/wordlists/seclists/Disc
 ```bash
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
 ```
+```bash
+dirb https://10.49.135.149:8443
+```
 
 ## 6. Linux ##
 
