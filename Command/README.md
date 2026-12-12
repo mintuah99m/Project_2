@@ -49,6 +49,9 @@ ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
 ```bash
 feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 ```
+```bash
+feroxbuster -u https://10.49.135.149:8443/ -w /usr/share/wordlists/seclists/Discovery/Web-Content/directory-list-lowercase-2.3-medium.txt -k
+```
 
 ## 5. Dirb ##
 
