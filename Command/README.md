@@ -490,6 +490,33 @@ Showing Result
 head -n 5 passwords.txt && tail -n 5 passwords.txt
 ```
 
+## Python SMTP Debugging Server (aiosmtpd) ##
+
+```bash
+python3 -m aiosmtpd -n -l 0.0.0.0:25 -c aiosmtpd.handlers.Debugging stdout
+```
+or
+```bash
+aiosmtpd -n -l 0.0.0.0:25 -c aiosmtpd.handlers.Debugging stdout 
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
