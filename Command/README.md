@@ -9,7 +9,7 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 ```bash
 export TERM=xterm
 ```
-## Port Scan ##
+Port Scan
 
 ```bash
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
