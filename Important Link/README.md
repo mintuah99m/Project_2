@@ -9,9 +9,9 @@ https://github.com/naacbin/CovenantDecryptor/blob/main/README.md
 ```bash
 https://hexbrainai.com/
 ```
-
-
-
-
+### Bounty Class ##
+```bash
+https://github.com/frank-leitner/portswigger-websecurity-academy.git
+```
 
 
