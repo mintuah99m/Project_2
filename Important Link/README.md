@@ -12,6 +12,7 @@ https://hexbrainai.com/
 ### Bounty Class ##
 ```bash
 https://github.com/frank-leitner/portswigger-websecurity-academy.git
+site:*.com intitle:index.of .env backup
 ```
 
 
