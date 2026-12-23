@@ -1,4 +1,4 @@
-  ### 📋 1. SMB Scanning and Enumeration with Nmap
+  # 📋 1. SMB Scanning and Enumeration with Nmap
 `To check whether SMB ports (139 and 445) are open on the target machine and to identify any vulnerabilities:`
 
 ## 1.1 Run all SMB enumeration scripts
