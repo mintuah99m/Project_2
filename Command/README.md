@@ -20,10 +20,9 @@ rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 ```
 
 
-## Directory Brute-forcing ##
+# Directory Brute-forcing 
 
-## 1. Gobuster ##
-
+### 1. Gobuster 
 ```bash
 gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
 ```
@@ -41,19 +40,16 @@ gobuster dir -u https://10.49.135.149:8443 -w /usr/share/wordlists/dirbuster/dir
 ```
 
 
-## 2. Dirsearch ##
-
+### 2. Dirsearch 
 ```bash
 dirsearch -u http://example.com -e php,html,js
 ```
-## 3. Fuff (Fuzz Faster U Fool) ##
-
+### 3. Fuff (Fuzz Faster U Fool) 
 ```bash
 ffuf -w /usr/share/wordlists/dirb/common.txt -u http://example.com
 ```
 
-## 4. Feroxbuster ##
-
+### 4. Feroxbuster 
 ```bash
 feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 ```
@@ -61,8 +57,7 @@ feroxbuster -u http://example.com -w /usr/share/wordlists/dirb/common.txt
 feroxbuster -u https://10.49.135.149:8443/ -w /usr/share/wordlists/seclists/Discovery/Web-Content/directory-list-lowercase-2.3-medium.txt -k
 ```
 
-## 5. Dirb ##
-
+### 5. Dirb 
 ```bash
 dirb http://example.com /usr/share/wordlists/dirb/common.txt
 ```
@@ -73,8 +68,7 @@ dirb http//10.49.135.149
 dirb https://10.49.135.149:8443
 ```
 
-## 6. Linux ##
-
+### 6. Linux 
 ```bash
 find / -type d -name "folder_name" 2>/dev/null
 ```
@@ -88,7 +82,7 @@ ls -d */
 locate "folder_name"
 ```
 
-## 7. Windows CMD ##
+### 7. Windows CMD 
 
 ```bash
 dir /AD /S /B
@@ -98,8 +92,9 @@ dir /S /P "folder_name"
 ```
 
 
-## Subdomain Enumeration ##
+# Subdomain Enumeration 
 
+### 1. All Subdomain
 ```bash
 subfinder -d example.com -o subdomains.txt
 ```
@@ -118,9 +113,29 @@ curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
 ```bash
 gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 ```
+### 2. Alive Subdomain Filter
+```bash
+subfinder -d megacorpone.com | httpx-toolkit
+```
+
+### 3. Filtering active or 'alive' subdomains (HTTP Probing)
+```bash
+httpx -l all_subdomains.txt -silent -o alive_subdomains.txt
+```
 
 
-## Vulnerability Scanning ##
+### 4. For additional information (including Status Code and Title)
+```bash
+httpx -l all_subdomains.txt -sc -title -tech-detect -o alive_details.txt
+```
+### 5. The entire task in one line (One-Liner)
+`If you wish, you can use a pipe (|) to find subdomains and filter for the active ones—all in a single command:`
+```bash
+subfinder -d example.com -silent | httpx -silent -o alive.txt
+```
+
+
+## Vulnerability Scanning 
 
 ## 1. Nuclei ##
 
