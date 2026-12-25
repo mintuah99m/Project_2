@@ -113,6 +113,9 @@ curl -s "https://crt.sh" | jq -r '.[].name_value' | sort -u
 ```bash
 gobuster dns -d example.com -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt
 ```
+```bash
+gobuster vhost -u http://incognito.com -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt --append-domain
+```
 ## 2. Alive Subdomain Filter
 ```bash
 subfinder -d megacorpone.com | httpx-toolkit
