@@ -1,4 +1,4 @@
-## tty_shell ##
+# tty_shell 
 
 ```bash
 python3 -c 'import pty; pty.spawn("/bin/bash")'
@@ -9,8 +9,8 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 ```bash
 export TERM=xterm
 ```
-## Port Scan ##
-
+# Port Scan 
+### 1. Nmap
 ```bash
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
 ```
