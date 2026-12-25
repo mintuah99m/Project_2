@@ -10,11 +10,11 @@ python -c 'import pty; pty.spawn("/bin/bash")'
 export TERM=xterm
 ```
 # Port Scan 
-### 1. Nmap
+## 1. Nmap
 ```bash
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
 ```
-### 2. Rustscan
+## 2. Rustscan
 ```bash
 rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 ```
@@ -22,7 +22,7 @@ rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 
 # Directory Brute-forcing 
 
-### 1. Gobuster 
+## 1. Gobuster 
 ```bash
 gobuster dir -u http://10.16.64.80 -w /usr/share/wordlists/dirb/common.txt
 ```
@@ -40,7 +40,7 @@ gobuster dir -u https://10.49.135.149:8443 -w /usr/share/wordlists/dirbuster/dir
 ```
 
 
-### 2. Dirsearch 
+## 2. Dirsearch 
 ```bash
 dirsearch -u http://example.com -e php,html,js
 ```
