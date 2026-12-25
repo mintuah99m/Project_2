@@ -137,7 +137,7 @@ subfinder -d example.com -silent | httpx -silent -o alive.txt
 
 # Vulnerability Scanning 
 
-### 1. Nuclei 
+## 1. Nuclei 
 
 ```bash
 nuclei -u https://example.com
@@ -152,7 +152,7 @@ nuclei -u https://example.com -s critical,high
 nuclei -update-templates
 ```
 
-### 2. Nmap 
+## 2. Nmap 
 
 ```bash
 nmap -sV --script vuln 192.168.1.1
@@ -162,13 +162,13 @@ nmap -p 445 --script smb-vuln* 192.168.1.1
 ```
 
 
-### 3. Nikto
+## 3. Nikto
 
 ```bash
 nikto -h http://example.com
 ```
 
-### 4. WPScan (WordPress) 
+## 4. WPScan (WordPress) 
 User Enumeration
 ```bash
 wpscan --url http://10.49.171.185/blog -e u
@@ -184,22 +184,22 @@ wpscan --url https://example.com --enumerate p,t,u
 P=Plugins  T=Themes U=Users
 ```
 
-### 5. SQLMap (SQL Injection) 
+## 5. SQLMap (SQL Injection) 
 
 ```bash
 sqlmap -u "http://example.com" --batch --dbs
 ```
 
-### 6. Dalfox (XSS - Cross-Site Scripting) 
+## 6. Dalfox (XSS - Cross-Site Scripting) 
 
 ```bash
 dalfox url "http://example.com"
 ```
 
 
-### 7. পূর্ণাঙ্গ সিস্টেম ও নেটওয়ার্ক স্ক্যানার (GUI / Enterprise Tools) 
+## 7. পূর্ণাঙ্গ সিস্টেম ও নেটওয়ার্ক স্ক্যানার (GUI / Enterprise Tools) 
 
-অটোমেটেড ড্যাশবোর্ড ও বিস্তারিত রিপোর্টের জন্য নিচের টুলগুলো সবচেয়ে বেশি ব্যবহৃত হয়:
+`অটোমেটেড ড্যাশবোর্ড ও বিস্তারিত রিপোর্টের জন্য নিচের টুলগুলো সবচেয়ে বেশি ব্যবহৃত হয়:`
 
 
 • OpenVAS (Greenbone): ওপেন-সোর্স এবং সম্পূর্ণ ফ্রি নেটওয়ার্ক ভালনারেবিলিটি স্ক্যানার।
