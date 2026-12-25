@@ -14,7 +14,7 @@ export TERM=xterm
 ```bash
 nmap -sS -sV -sC -vv -T5 10.16.64.80 -oN Scane.txt -A
 ```
-### Rustscan
+### 2. Rustscan
 ```bash
 rustscan -a 10.16.64.80 --ulimit 5000 -- -A -sS -sV -sC -oN Scane_result.txt
 ```
