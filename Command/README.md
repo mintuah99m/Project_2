@@ -397,7 +397,7 @@ hydra -L usernames.txt -P passwords.txt 192.168.142.129 ftp
 hydra -L usernames.txt -P passwords.txt ftp://192.168.142.129 
 ```
 
-## 1.4 HTTP POST Form (Web Login Page) 
+#### 1.4 HTTP POST Form (Web Login Page) 
 `HTTP POST Form (ওয়েব লগইন পেজ)
 এর জন্য লগইন পাথ, রিকোয়েস্ট বডি (^USER^ এবং ^PASS^ ব্যবহার করে) এবং ভুল লগইনে যে এরর মেসেজ আসে তা উল্লেখ করতে হয়`
 
@@ -454,7 +454,7 @@ exploit
 run
 ```
 
-## impacket-secretsdump ##
+# impacket-secretsdump 
 
 ```bash
 impacket-secretsdump -sam Windows/System32/config/SAM \
@@ -492,7 +492,7 @@ python3 /usr/share/doc/python3-impacket/examples/dpapi.py masterkey \
 ```
 
 
-## Passwords Wordlist Making ##
+# Passwords Wordlist Making 
 
 use Terminal
 ```bash
@@ -510,7 +510,7 @@ Showing Result
 head -n 5 passwords.txt && tail -n 5 passwords.txt
 ```
 
-## Python SMTP Debugging Server (aiosmtpd) ##
+# Python SMTP Debugging Server (aiosmtpd) 
 
 ```bash
 python3 -m aiosmtpd -n -l 0.0.0.0:25 -c aiosmtpd.handlers.Debugging stdout
