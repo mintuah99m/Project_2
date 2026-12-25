@@ -211,7 +211,7 @@ dalfox url "http://example.com"
 
 # Passwords Crack 
 
-### 1. Hashcat 
+## 1. Hashcat 
 
 #### 1.1 মৌলিক সিনট্যাক্স (Basic Syntax) 
 
@@ -264,7 +264,7 @@ hashcat -m 0 hashes.txt rockyou.txt -w 3 -O
 ```
 
 
-## 2. John The Ripper ##
+## 2. John The Ripper 
 
 (passphrase-protected) SSH প্রাইভেট কী (id_rsa)-কে এমন একটি ফরম্যাটে (হ্যাশ) রূপান্তর করতে ব্যবহৃত হয়
 
