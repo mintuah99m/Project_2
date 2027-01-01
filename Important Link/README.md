@@ -18,7 +18,7 @@ site:*.com intitle:index.of .env backup
 ```bash
 https://gist.github.com/mgeeky/cbc7017986b2ec3e247aab0b01a9edcd
 ```
-## pkexe python link
+## pkexe-exploit python link
 ```bash
 https://github.com/Almorabea/pkexec-exploit/blob/main/CVE-2021-4034.py
 ```
